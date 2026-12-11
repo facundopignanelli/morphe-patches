@@ -2405,4 +2405,49 @@ Tap here to open OpenRouter.ai"</string>
     <string name="morphe_tablet">Tablet</string>
     <!-- 'Watch later' should be translated using the same localized wording YouTube displays for the playlist. -->
     <string name="morphe_watch_later">Watch later</string>
+
+    <!-- interaction.watchlatertriage.watchLaterTriagePatch -->
+    <string name="morphe_wl_triage_category_title">Watch Later Triage</string>
+    <string name="morphe_wl_triage_enabled_title">Enable Watch Later triage</string>
+    <string name="morphe_wl_triage_enabled_summary">Adds top toolbar launcher and player overlay triage buttons synced with Switchyard</string>
+    <string name="morphe_wl_triage_server_url_title">Switchyard server URL</string>
+    <string name="morphe_wl_triage_server_url_summary">Base URL of your Switchyard instance (default: https://chaozz.ar)</string>
+    <string name="morphe_wl_triage_api_token_title">Device bearer token</string>
+    <string name="morphe_wl_triage_api_token_summary">Scoped Watch Later token (sy_tok_...) created in Switchyard</string>
+    <string name="morphe_wl_triage_countdown_sec_title">Completion countdown seconds</string>
+    <string name="morphe_wl_triage_countdown_sec_summary">Fallback countdown seconds when prompting on video end</string>
+    <string name="morphe_wl_triage_toolbar_desc">Watch Later triage</string>
+    <string name="morphe_wl_triage_skip_desc">Skip Watch Later video (%1$d skips left)</string>
+    <string name="morphe_wl_triage_delete_desc">Remove from Watch Later</string>
+    <string name="morphe_wl_triage_audio_desc">Save as Audio and remove from Watch Later</string>
+    <string name="morphe_wl_triage_setup_title">Configure Watch Later triage</string>
+    <string name="morphe_wl_triage_setup_message">Enter your Switchyard base URL and scoped Watch Later bearer token (sy_tok_...).</string>
+    <string name="morphe_wl_triage_setup_server_hint">https://chaozz.ar</string>
+    <string name="morphe_wl_triage_setup_token_hint">sy_tok_...</string>
+    <string name="morphe_wl_triage_setup_save">Save &amp; Connect</string>
+    <string name="morphe_wl_triage_menu_title">Watch Later triage</string>
+    <string name="morphe_wl_triage_menu_start">Play next shuffled video</string>
+    <string name="morphe_wl_triage_menu_reshuffle">Reshuffle queue</string>
+    <string name="morphe_wl_triage_menu_sync">Sync Watch Later now</string>
+    <string name="morphe_wl_triage_menu_configure">Configure server &amp; token</string>
+    <string name="morphe_wl_triage_menu_exit">Exit triage mode</string>
+    <string name="morphe_wl_triage_complete_title">Finished Watch Later video</string>
+    <string name="morphe_wl_triage_complete_countdown">Removing from Watch Later in %1$ds…</string>
+    <string name="morphe_wl_triage_complete_manual">Remove this video from Watch Later and play next?</string>
+    <string name="morphe_wl_triage_complete_remove_next">Remove &amp; Next</string>
+    <string name="morphe_wl_triage_complete_keep_next">Keep &amp; Next</string>
+    <string name="morphe_wl_triage_toast_loading">Loading Watch Later triage queue…</string>
+    <string name="morphe_wl_triage_toast_skipped">Skipped (%1$d skips left)</string>
+    <string name="morphe_wl_triage_toast_overflowed">6th skip — moved to %1$s</string>
+    <string name="morphe_wl_triage_toast_deleted">Removed from Watch Later</string>
+    <string name="morphe_wl_triage_toast_saved_audio">Saved as Audio &amp; removed from Watch Later</string>
+    <string name="morphe_wl_triage_toast_completed_removed">Removed watched video from Watch Later</string>
+    <string name="morphe_wl_triage_toast_completed_kept">Kept in Watch Later</string>
+    <string name="morphe_wl_triage_toast_queue_empty">Watch Later queue is empty</string>
+    <string name="morphe_wl_triage_toast_exited">Exited Watch Later triage</string>
+    <string name="morphe_wl_triage_toast_reshuffled">Queue reshuffled</string>
+    <string name="morphe_wl_triage_toast_sync_started">Watch Later sync started on Switchyard</string>
+    <string name="morphe_wl_triage_toast_auth_invalid">Device token rejected or missing — tap Watch Later icon to configure</string>
+    <string name="morphe_wl_triage_toast_cookies_expired">Switchyard YouTube cookies need refresh</string>
+    <string name="morphe_wl_triage_toast_error">Watch Later error: %1$s</string>
 </resources>

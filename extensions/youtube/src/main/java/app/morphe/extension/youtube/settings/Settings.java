@@ -483,6 +483,12 @@ public class Settings extends SharedYouTubeSettings {
     public static final BooleanSetting SPOOF_DEVICE_DIMENSIONS = new BooleanSetting("morphe_spoof_device_dimensions", FALSE, true,
             "morphe_spoof_device_dimensions_user_dialog_message");
 
+    // Watch Later triage
+    public static final BooleanSetting WATCH_LATER_TRIAGE_ENABLED = new BooleanSetting("morphe_wl_triage_enabled", TRUE, false);
+    public static final StringSetting WATCH_LATER_TRIAGE_SERVER_URL = new StringSetting("morphe_wl_triage_server_url", "https://chaozz.ar", false, parent(WATCH_LATER_TRIAGE_ENABLED));
+    public static final StringSetting WATCH_LATER_TRIAGE_API_TOKEN = new StringSetting("morphe_wl_triage_api_token", "", false, parent(WATCH_LATER_TRIAGE_ENABLED));
+    public static final StringSetting WATCH_LATER_TRIAGE_COUNTDOWN_SECONDS = new StringSetting("morphe_wl_triage_countdown_sec", "5", false, parent(WATCH_LATER_TRIAGE_ENABLED));
+
     // Spoof video streams (Miscellaneous)
     public static final EnumSetting<ClientType> SPOOF_VIDEO_STREAMS_CLIENT_TYPE = new EnumSetting<>("morphe_spoof_video_streams_client_type", ClientType.TV_SABR, true, parent(SPOOF_VIDEO_STREAMS));
     public static final BooleanSetting SPOOF_VIDEO_STREAMS_AV1 = new BooleanSetting("morphe_spoof_video_streams_av1", FALSE, true,
