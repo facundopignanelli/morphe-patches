@@ -144,7 +144,6 @@ Om dit tijdens het afspelen op de achtergrond te laten werken, moet het batterij
   <string name="morphe_disable_chapter_skip_double_tap_summary">Schakelt de dubbele tik met twee vingers uit die hoofdstukken overslaat, wat per ongeluk met één vinger kan worden geactiveerd</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">Download video\'s, podcasts of liedjes met apps van derden</string>
   <string name="morphe_download_force_4k_summary">Biedt 1440p- en 4K-downloads aan, zelfs als YouTube besluit dat dit apparaat ze niet kan afspelen</string>
   <string name="morphe_download_audio_language_title">Voorkeurstaal voor audio-downloads</string>
   <string name="morphe_download_audio_language_summary">Video\'s zonder audiospoor in deze taal slaan het standaardspoor op</string>
@@ -152,6 +151,13 @@ Om dit tijdens het afspelen op de achtergrond te laten werken, moet het batterij
   <string name="morphe_download_audio_language_entry_default">Standaard audiospoor</string>
   <string name="morphe_download_quality_about_title">1080p niet beschikbaar</string>
   <string name="morphe_download_quality_about_summary">Als in-app downloads geen 1080p aanbieden, schakel dan \'Apparaatafmetingen nabootsen\' in bij Geavanceerde instellingen</string>
+  <string name="morphe_export_video_download_load_failed">Kon de videoformaten niet laden</string>
+  <string name="morphe_export_video_download_in_progress">Video wordt al gedownload</string>
+  <string name="morphe_export_video_download_started">Video downloaden</string>
+  <string name="morphe_export_video_download_playlist_unsupported">Afspeellijsten kunnen niet worden geëxporteerd naar documenten. Download in plaats daarvan elke video afzonderlijk</string>
+  <string name="morphe_export_video_download_progress">Video downloaden: %s%%</string>
+  <string name="morphe_export_video_download_canceled">Download geannuleerd</string>
+  <string name="morphe_export_video_download_failed">Kon de video niet downloaden</string>
   <string name="morphe_export_download_failed">Kon de video niet exporteren</string>
   <string name="morphe_export_download_folder_title">Opgeslagen video\'s exporteren</string>
   <string name="morphe_export_download_folder_summary">"Exporteer in de app opgeslagen video's naar de opslag van je apparaat via het fly-outmenu voor downloads in de app. Tik hier om de exportmap te wijzigen
@@ -1034,6 +1040,8 @@ Video's worden opgevraagd via een kort voorvoegsel van de gehashte video-ID, zod
   <string name="morphe_dearrow_titles_search_title">Zoekresultaten</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">Tabblad Abonnementen</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">Toon onscherpte miniaturen</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">Vervangt ook de miniaturen die YouTube vervaagt als gevoelige inhoud, zodat deze niet vervaagd zijn</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">Toon DeArrow-knop</string>
   <string name="morphe_dearrow_vote_button_summary">Voegt een knop toe aan de bovenkant van de videospeler om te stemmen op DeArrow-titels en miniaturen, of om nieuwe in te dienen</string>
@@ -1926,11 +1934,14 @@ Om het 'Audio Track'-menu weer te geven, wijzig 'Spoof video streams' naar elke 
   <string name="morphe_change_start_page_entry_music">Muziek</string>
   <string name="morphe_change_start_page_entry_news">Nieuws</string>
   <string name="morphe_change_start_page_entry_notifications">Meldingen</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">Premium-ledenhub</string>
+  <string name="morphe_change_start_page_entry_purchases">Aankopen</string>
   <string name="morphe_change_start_page_entry_shopping">Winkelen</string>
   <string name="morphe_change_start_page_entry_sports">Sport</string>
   <string name="morphe_change_start_page_entry_trending">Trends</string>
   <string name="morphe_change_start_page_entry_virtual_reality">Virtuele realiteit</string>
   <string name="morphe_change_start_page_entry_your_clips">Je clips</string>
+  <string name="morphe_change_start_page_entry_your_videos">Je video\'s</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">Statusbalk oplossen die bovenste balken bedekt</string>
   <string name="morphe_fix_status_bar_layout_summary">Houdt de lay-out van de statusbalk consistent, zodat deze de bovenste balken niet bedekt en er geen lege ruimte boven de speler overblijft. Schakel dit uit als de app crasht of als de bovenste balken verkeerd eruitzien</string>

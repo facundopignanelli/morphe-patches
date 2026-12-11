@@ -144,7 +144,6 @@ Para que siga funcionando durante la reproducción en segundo plano, establece e
   <string name="morphe_disable_chapter_skip_double_tap_summary">Desactiva el gesto de doble toque con dos dedos que omite capítulos, lo que podría activarse accidentalmente con un dedo</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">Descarga vídeos, podcasts o canciones con aplicaciones de descarga de terceros</string>
   <string name="morphe_download_force_4k_summary">Ofrece descargas en 1440p y 4K incluso si YouTube decide que este dispositivo no puede reproducirlas</string>
   <string name="morphe_download_audio_language_title">Idioma de audio preferido para la descarga</string>
   <string name="morphe_download_audio_language_summary">Los videos que no tengan una pista de audio en este idioma guardarán la pista predeterminada</string>
@@ -152,6 +151,13 @@ Para que siga funcionando durante la reproducción en segundo plano, establece e
   <string name="morphe_download_audio_language_entry_default">Pista de audio predeterminada</string>
   <string name="morphe_download_quality_about_title">1080p no disponible</string>
   <string name="morphe_download_quality_about_summary">Si las descargas dentro de la aplicación no ofrecen 1080p, activa \"Simular dimensiones del dispositivo\" en los Ajustes avanzados</string>
+  <string name="morphe_export_video_download_load_failed">No se pudieron cargar los formatos de vídeo</string>
+  <string name="morphe_export_video_download_in_progress">El vídeo ya se está descargando</string>
+  <string name="morphe_export_video_download_started">Descargando vídeo</string>
+  <string name="morphe_export_video_download_playlist_unsupported">Las listas de reproducción no se pueden exportar a documentos. Descargue cada vídeo individualmente</string>
+  <string name="morphe_export_video_download_progress">Descargando vídeo: %s%%</string>
+  <string name="morphe_export_video_download_canceled">Descarga cancelada</string>
+  <string name="morphe_export_video_download_failed">No se pudo descargar el vídeo</string>
   <string name="morphe_export_download_failed">No se ha podido exportar el vídeo</string>
   <string name="morphe_export_download_folder_title">Exportar vídeos guardados</string>
   <string name="morphe_export_download_folder_summary">"Exporta los vídeos guardados en la aplicación al almacenamiento de tu dispositivo utilizando el menú desplegable de descargas de la aplicación. Pulsa aquí para cambiar la carpeta de exportación
@@ -1034,6 +1040,8 @@ Los vídeos se solicitan mediante un prefijo corto del ID de vídeo con hash, po
   <string name="morphe_dearrow_titles_search_title">Resultados de búsqueda</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">Pestaña Suscripciones</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">Mostrar miniaturas sin desenfocar</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">También reemplaza las miniaturas que YouTube desenfoca como contenido sensible, para que no estén desenfocadas</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">Mostrar botón de DeArrow</string>
   <string name="morphe_dearrow_vote_button_summary">Añade un botón en la parte superior del reproductor de vídeo para votar los títulos y miniaturas de DeArrow, o enviar otros nuevos</string>
@@ -1926,11 +1934,14 @@ Para mostrar el menú 'Pista de audio', cambia 'Falsificar transmisiones de víd
   <string name="morphe_change_start_page_entry_music">Música</string>
   <string name="morphe_change_start_page_entry_news">Noticias</string>
   <string name="morphe_change_start_page_entry_notifications">Notificaciones</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">Centro para miembros Premium</string>
+  <string name="morphe_change_start_page_entry_purchases">Compras</string>
   <string name="morphe_change_start_page_entry_shopping">Compras</string>
   <string name="morphe_change_start_page_entry_sports">Deportes</string>
   <string name="morphe_change_start_page_entry_trending">Tendencias</string>
   <string name="morphe_change_start_page_entry_virtual_reality">Realidad virtual</string>
   <string name="morphe_change_start_page_entry_your_clips">Tus clips</string>
+  <string name="morphe_change_start_page_entry_your_videos">Tus videos</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">Corregir barra de estado que cubre barras superiores</string>
   <string name="morphe_fix_status_bar_layout_summary">Mantiene la uniformidad del diseño de la barra de estado, de modo que no cubra las barras superiores y no deje ningún espacio vacío encima del reproductor. Desactiva esta opción si la aplicación se bloquea o las barras superiores no se ven bien.</string>

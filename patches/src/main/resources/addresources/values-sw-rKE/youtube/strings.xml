@@ -144,7 +144,6 @@ Ili kuendelea kufanya kazi wakati wa uchezaji wa nyuma, weka matumizi ya betri y
   <string name="morphe_disable_chapter_skip_double_tap_summary">Huondoa ishara ya kugusa mara mbili kwa vidole viwili inayoruka sura, ambayo inaweza kuchochewa kwa bahati mbaya kwa kidole kimoja</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">Pakua video, podikasti, au nyimbo kwa kutumia programu za kupakulia za upande wa tatu</string>
   <string name="morphe_download_force_4k_summary">Inatoa upakuaji wa 1440p na 4K hata kama YouTube itahamua kuwa kifaa hiki hakiwezi kuzicheza</string>
   <string name="morphe_download_audio_language_title">Lugha ya sauti inayopendelewa ya kupakua</string>
   <string name="morphe_download_audio_language_summary">Video zisizo na njia ya sauti katika lugha hii huhifadhi njia ya kawaida</string>
@@ -152,6 +151,13 @@ Ili kuendelea kufanya kazi wakati wa uchezaji wa nyuma, weka matumizi ya betri y
   <string name="morphe_download_audio_language_entry_default">Njia ya kawaida ya sauti</string>
   <string name="morphe_download_quality_about_title">1080p haipatikani</string>
   <string name="morphe_download_quality_about_summary">Ikiwa pakua za ndani ya programu hazitoi 1080p, washa \'Igiza vipimo vya kifaa\' katika mipangilio ya Advanced</string>
+  <string name="morphe_export_video_download_load_failed">Hakuweza kupakia miundo ya video</string>
+  <string name="morphe_export_video_download_in_progress">Video tayari inapakuliwa</string>
+  <string name="morphe_export_video_download_started">Inapakua video</string>
+  <string name="morphe_export_video_download_playlist_unsupported">Orodha za nyimbo haziwezi kuhamishiwa kwenye nyaraka. Pakua kila video badala yake</string>
+  <string name="morphe_export_video_download_progress">Inapakua video: %s%%</string>
+  <string name="morphe_export_video_download_canceled">Upakuaji umeghairiwa</string>
+  <string name="morphe_export_video_download_failed">Hakuweza kupakua video</string>
   <string name="morphe_export_download_failed">Hakuwezekana kusafirisha video</string>
   <string name="morphe_export_download_folder_title">Export video zilizohifadhiwa</string>
   <string name="morphe_export_download_folder_summary">"Hamisha video zilizohifadhiwa ndani ya programu kwenda kwenye hifadhi ya kifaa chako ukitumia menyu ya kupakua ya ndani ya programu. Gusa hapa ili kubadilisha folda ya uhamishaji
@@ -1034,6 +1040,8 @@ Video huombwa kwa kutumia kiambishi kifupi cha ID ya video iliyofichwa, hivyo se
   <string name="morphe_dearrow_titles_search_title">Matokeo ya utafutaji</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">Tab ya Usajili</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">Onyesha thumbnails zisizofifishwa</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">Pia inabadilisha thumbnails ambazo YouTube inazififisha kama maudhui nyeti, ili zisififishwe</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">Onyesha kitufe cha DeArrow</string>
   <string name="morphe_dearrow_vote_button_summary">Huongeza kitufe juu ya kicheza video ili kupiga kura kwa vichwa vya habari na picha za DeArrow, au kutuma vipya</string>
@@ -1926,11 +1934,14 @@ Ili kuonyesha menyu ya 'Audio Track', badilisha 'Spoof video streams' kuwa mteja
   <string name="morphe_change_start_page_entry_music">Muziki</string>
   <string name="morphe_change_start_page_entry_news">Habari</string>
   <string name="morphe_change_start_page_entry_notifications">Arifa</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">Kituo cha wanachama wa Premium</string>
+  <string name="morphe_change_start_page_entry_purchases">Manunuzi</string>
   <string name="morphe_change_start_page_entry_shopping">Ununuzi</string>
   <string name="morphe_change_start_page_entry_sports">Michezo</string>
   <string name="morphe_change_start_page_entry_trending">Yaliyovuma</string>
   <string name="morphe_change_start_page_entry_virtual_reality">Uhalisia Pepe</string>
   <string name="morphe_change_start_page_entry_your_clips">Vipande vyako</string>
+  <string name="morphe_change_start_page_entry_your_videos">Video zako</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">Rekebisha upau wa hali unaofunika upau wa juu</string>
   <string name="morphe_fix_status_bar_layout_summary">Huifanya mpangilio ya upau wa hali kuwa thabiti, ili isifunike upau wa juu na isiache nafasi tupu juu ya kichezaji. Zima hii ikiwa programu itafunga ghafla au upau wa juu ukionekana vibaya</string>

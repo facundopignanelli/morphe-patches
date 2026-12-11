@@ -144,7 +144,6 @@ Til að halda þessu virku við spilun í bakgrunni, stilltu rafhlutunotkun YouT
   <string name="morphe_disable_chapter_skip_double_tap_summary">Slökkva á tvísmelli með tveimur fingrum sem sleppir köflum, en það gæti óvart virkjast með einum fingri</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">Hlaða niður myndskeiðum, hlaðvörpum eða lögum með niðurhalsforritum frá þriðja aðila.</string>
   <string name="morphe_download_force_4k_summary">Bjóðu upp á 1440p og 4K niðurhal jafnvel þótt YouTube ákveði að þessu tæki sé ekki hægt að spila þau</string>
   <string name="morphe_download_audio_language_title">Valið hljóðmál fyrir niðurherjun</string>
   <string name="morphe_download_audio_language_summary">Myndbandum sem hafa ekki hljóðspor á þessu máli er vistað með sjálfgefnu spori</string>
@@ -152,6 +151,13 @@ Til að halda þessu virku við spilun í bakgrunni, stilltu rafhlutunotkun YouT
   <string name="morphe_download_audio_language_entry_default">Sjálfgefið hljóðspor</string>
   <string name="morphe_download_quality_about_title">1080p ekki aðgengilegt</string>
   <string name="morphe_download_quality_about_summary">Ef hlaðningar í appinu bjóða ekki 1080p, kveiktu á \"Herma eftir stærð tækis\" í Háaðallum stillingum</string>
+  <string name="morphe_export_video_download_load_failed">Tókst ekki að hlaða myndbands sniðum</string>
+  <string name="morphe_export_video_download_in_progress">Myndband er þegar að sækjast</string>
+  <string name="morphe_export_video_download_started">Sæki myndband</string>
+  <string name="morphe_export_video_download_playlist_unsupported">Ekki er hægt að útflutta spilunalista í skjöl. Sækju hvert myndband fyrir sig</string>
+  <string name="morphe_export_video_download_progress">Sæki myndband: %s%%</string>
+  <string name="morphe_export_video_download_canceled">Sækjunni lýst</string>
+  <string name="morphe_export_video_download_failed">Tókst ekki að sækja myndbandið</string>
   <string name="morphe_export_download_failed">Ekki tókst að flytja út myndbandið</string>
   <string name="morphe_export_download_folder_title">Flytja vistuð myndskeið</string>
   <string name="morphe_export_download_folder_summary">"Flytja út myndbönd sem eru vistuð í forritinu í geymslu tækisins með niðurhalsvalmyndinni. Ýttu hér til að breyta útflutningsmöppu
@@ -1034,6 +1040,8 @@ Myndskeið eru beðin um með stuttu forskeyti af dulkóðuðu myndskeiðsauðke
   <string name="morphe_dearrow_titles_search_title">Leitarniðurstöður</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">Áskriftaflipi</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">Sýna óskýrðar smástærðir</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">Skiptir einnig um þær smástærðir sem YouTube óskýrir sem viðkvætt efni, svo þær séu ekki óskýrðar</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">Sýna DeArrow-hnappinn</string>
   <string name="morphe_dearrow_vote_button_summary">Bætir hnappi efst í myndspilaranum til að greiða fyrir atkvæðagjöf um DeArrow-titla og þumblísteinar, eða senda inn nýja</string>
@@ -1926,11 +1934,14 @@ Til að sýna valmyndina 'Hljóðrás', breyttu 'Falsa myndstrauma' í hvaða bi
   <string name="morphe_change_start_page_entry_music">Tónlist</string>
   <string name="morphe_change_start_page_entry_news">Fréttir</string>
   <string name="morphe_change_start_page_entry_notifications">Tilkynningar</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">Miðstöð Premium-meðlima</string>
+  <string name="morphe_change_start_page_entry_purchases">Kaupir</string>
   <string name="morphe_change_start_page_entry_shopping">Verslun</string>
   <string name="morphe_change_start_page_entry_sports">Íþróttir</string>
   <string name="morphe_change_start_page_entry_trending">Vinsælt</string>
   <string name="morphe_change_start_page_entry_virtual_reality">Sýndarveruleiki</string>
   <string name="morphe_change_start_page_entry_your_clips">Klippurnar þínar</string>
+  <string name="morphe_change_start_page_entry_your_videos">Vídeón þín</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">Laga stöðustiku sem þekur efstu stikurnar</string>
   <string name="morphe_fix_status_bar_layout_summary">Heldur útliti stöðustikunnar samræmdu, svo hún þeki ekki efstu stikurnar og skilji ekki eftir tómt svæði fyrir ofan spilarann. Slökktu á þessu ef forritið hrynur eða efstu stikurnar líta rangt út</string>

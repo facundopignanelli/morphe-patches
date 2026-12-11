@@ -144,7 +144,6 @@ Second \"item\" text"</string>
   <string name="morphe_disable_chapter_skip_double_tap_summary">משבית את מחוות ההקשה הכפולה בשתי אצבעות שמדלגת על פרקים, שעשויה להיות מופעלת בטעות עם אצבע אחת</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">הורד סרטונים, פודקאסטים או שירים באמצעות אפליקציות הורדה של צד שלישי</string>
   <string name="morphe_download_force_4k_summary">מציע הורדות ב-1440p וב-4K גם אם YouTube מחליט שמכשיר זה אינו יכול להריץ אותן</string>
   <string name="morphe_download_audio_language_title">שפת שמע מועדפת להורדה</string>
   <string name="morphe_download_audio_language_summary">סרטונים ללא פס קול בשפה זו ישמרו את פס הקול ברירת המחדל</string>
@@ -152,6 +151,13 @@ Second \"item\" text"</string>
   <string name="morphe_download_audio_language_entry_default">פס קול ברירת מחדל</string>
   <string name="morphe_download_quality_about_title">1080p אינו זמין</string>
   <string name="morphe_download_quality_about_summary">אם הורדות בתוך האפליקציה אינן מציעות 1080p, הפעל את \"זייף מימדי מכשיר\" בהגדרות מתקדמות</string>
+  <string name="morphe_export_video_download_load_failed">לא ניתן היה לטעון את פורמטי הווידאו</string>
+  <string name="morphe_export_video_download_in_progress">הווידאו כבר נמצא בתהליך הורדה</string>
+  <string name="morphe_export_video_download_started">מוריד וידאו</string>
+  <string name="morphe_export_video_download_playlist_unsupported">לא ניתן לייצא פלייליסטים למסמכים. הורד כל סרטון בנפרד</string>
+  <string name="morphe_export_video_download_progress">מוריד וידאו: %s%%</string>
+  <string name="morphe_export_video_download_canceled">ההורדה בוטלה</string>
+  <string name="morphe_export_video_download_failed">לא ניתן היה להוריד את הווידאו</string>
   <string name="morphe_export_download_failed">לא ניתן היה לייצא את הסרטון</string>
   <string name="morphe_export_download_folder_title">ייצוא סרטונים שמורים</string>
   <string name="morphe_export_download_folder_summary">"ייצוא סרטונים שנשמרו באפליקציה לאחסון במכשיר באמצעות תפריט ההורדות באפליקציה. הקש כאן כדי לשנות את תיקיית הייצוא
@@ -1034,6 +1040,8 @@ Second \"item\" text"</string>
   <string name="morphe_dearrow_titles_search_title">תוצאות חיפוש</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">כרטיסיית מינויים</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">הצג תמונות תצוגה מקדימה ללא טשטוש</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">מחליף גם את תמונות התצוגה המקדימה ש-YouTube מטשטש כתוכן רגיש, כדי שלא יהיו מטושטשות</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">הצג לחצן DeArrow</string>
   <string name="morphe_dearrow_vote_button_summary">מוסיף לחצן לחלק העליון של נגן הווידאו להצבעה על כותרות ותמונות ממוזערות של DeArrow, או להגשה של כותרות ותמונות חדשות</string>
@@ -1926,11 +1934,14 @@ Second \"item\" text"</string>
   <string name="morphe_change_start_page_entry_music">מוזיקה</string>
   <string name="morphe_change_start_page_entry_news">חדשות</string>
   <string name="morphe_change_start_page_entry_notifications">עדכונים</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">מרכז חברי Premium</string>
+  <string name="morphe_change_start_page_entry_purchases">רכישות</string>
   <string name="morphe_change_start_page_entry_shopping">קניות</string>
   <string name="morphe_change_start_page_entry_sports">ספורט</string>
   <string name="morphe_change_start_page_entry_trending">טרנדים</string>
   <string name="morphe_change_start_page_entry_virtual_reality">מציאות מדומה</string>
   <string name="morphe_change_start_page_entry_your_clips">הקליפים שלך</string>
+  <string name="morphe_change_start_page_entry_your_videos">הסרטונים שלך</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">תיקון שורת הסטטוס שמכסה את הסרגלים העליונים</string>
   <string name="morphe_fix_status_bar_layout_summary">שומר על פריסה עקבית של שורת הסטטוס, כך שהיא לא מכסה את הסרגלים העליונים ולא משאירה רווח ריק מעל הנגן. כבה אפשרות זו אם האפליקציה קורסת או שהסרגלים העליונים נראים לא תקין</string>

@@ -66,6 +66,24 @@ Second \"item\" text"</string>
   <string name="morphe_snap_feed_scroll_title">Κυλίσme feed με snap</string>
   <string name="morphe_snap_feed_scroll_summary_on">Κάθε γρήγορο άγγιγμα γλιστρά στο πάνω μέρος της επόμενης ή προηγούμενης ανάρτησης. Οι αργές συρθίσεις κυλίσουν κανονικά</string>
   <string name="morphe_snap_feed_scroll_summary_off">Τα γρήγορα αγγίγματα κυλίσουν το feed ελεύθερα</string>
+  <!-- layout.feedcards.roundedPostCardsPatch -->
+  <string name="morphe_feed_cards_title">Στρογγυλεμένες κάρτες</string>
+  <string name="morphe_feed_cards_summary_on">Οι αναρτήσεις του feed εμφανίζονται ως στρογγυλεμένες κάρτες με κενό γύρω τους</string>
+  <string name="morphe_feed_cards_summary_off">Οι αναρτήσεις του feed εμφανίζονται ως απλή λίστα με γραμμές διαχωρισμού</string>
+  <string name="morphe_feed_cards_ai_hint">Μετατρέψτε τις αναρτήσεις του feed σε ξεχωριστές στρογγυλεμένες κάρτες αντί για μια απλή λίστα με γραμμές διαχωρισμού</string>
+  <string name="morphe_feed_cards_corner_title">Στρογγυλότητα γωνιών</string>
+  <string name="morphe_feed_cards_corner_summary">Πόσο στρογγυλεμένες είναι οι γωνίες της κάρτας. Το 0 δημιουργεί τετράγωνες κάρτες</string>
+  <string name="morphe_feed_cards_spacing_title">Απόσταση καρτών</string>
+  <string name="morphe_feed_cards_spacing_summary">Χώρος γύρω από κάθε κάρτα</string>
+  <string name="morphe_feed_cards_stacked_title">Στοίβα κάρτας</string>
+  <string name="morphe_feed_cards_stacked_summary_on">Στα feed της αρχικής σελίδας, οι επερχόμενες δημοσιεύσεις συσσωρεύονται πάνω από τη κάτω γραμμή σαν μια στοίβα καρτών με απαλές σκιές</string>
+  <string name="morphe_feed_cards_stacked_summary_off">Οι επερχόμενες δημοσιεύσεις εμφανίζονται ως μια κανονική λίστα</string>
+  <string name="morphe_feed_cards_stack_count_title">Κάρτες στη στοίβα</string>
+  <string name="morphe_feed_cards_stack_count_summary">Πόσες επερχόμενες δημοσιεύσεις συσσωρεύονται πάνω από τη κάτω γραμμή</string>
+  <string name="morphe_feed_cards_stack_dim_amount_title">Σκόταμα στοίβας</string>
+  <string name="morphe_feed_cards_stack_dim_amount_summary">Πόσο θα σβήνουν οι κάρτες στη στοίβα προς το φόντο. Το 0 το απενεργοποιεί</string>
+  <string name="morphe_feed_cards_stack_blur_amount_title">Θόλωμα στοίβας</string>
+  <string name="morphe_feed_cards_stack_blur_amount_summary">Πόσες κάρτες στη στοίβα θα θολώσουν. Το 0 το απενεργοποιεί</string>
   <!-- layout.avatars.highQualityAvatarsPatch -->
   <string name="morphe_high_quality_avatars_title">Avatar υψηλής ποιότητας</string>
   <string name="morphe_high_quality_avatars_summary">Εμφανίζει τα avatar των χρηστών σε πλήρη ανάλυση</string>

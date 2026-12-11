@@ -46,6 +46,13 @@ Second \"item\" text"</string>
   <string name="morphe_export_download_notification_channel">பதிவிறக்க ஏற்றுமதிகள்</string>
   <string name="morphe_export_download_saved">பதிவிறக்கம் %s-க்கு ஏற்றுமதி செய்யப்பட்டது</string>
   <string name="morphe_export_download_failed">பதிவிறக்கத்தை ஏற்றுமதி செய்ய முடியவில்லை</string>
+  <string name="morphe_export_video_download_load_failed">பதிவிறக்க வடிவங்களை ஏற்ற முடியவில்லை</string>
+  <string name="morphe_export_video_download_in_progress">ஏற்கனவே பதிவிறக்கம் செய்யப்படுகிறது</string>
+  <string name="morphe_export_video_download_started">பதிவிறக்கம் செய்யப்படுகிறது</string>
+  <string name="morphe_export_video_download_progress">பதிவிறக்கம் செய்யப்படுகிறது: %s%%</string>
+  <string name="morphe_export_video_download_canceled">பதிவிறக்கம் ரத்து செய்யப்பட்டது</string>
+  <string name="morphe_export_video_download_failed">பதிவிறக்கம் செய்ய முடியவில்லை</string>
+  <string name="morphe_export_video_download_playlist_unsupported">ஆல்பங்கள் மற்றும் பிளேலிஸ்ட்டுகளை ஆவணங்களுக்கு ஏற்றுமதி செய்ய முடியாது. அதற்குப் பதிலாக ஒவ்வொரு பாடலையும் பதிவிறக்கவும்</string>
   <string name="morphe_export_download_all_flyout_title">அனைத்தையும் சாதனத்திற்கு ஏற்றுமதி செய்</string>
   <string name="morphe_export_download_all_started">அனைத்துப் பதிவிறக்கங்களையும் ஏற்றுமதி செய்கிறது</string>
   <string name="morphe_export_download_all_title">அனைத்து பதிவிறக்கங்கள்</string>
@@ -182,6 +189,13 @@ Second \"item\" text"</string>
   <!-- flyoutmenu.components.hideFlyoutMenuComponentsPatch -->
   <string name="morphe_music_hide_flyout_menu_3_column_component_ai_hint">மூன்று-புள்ளி பாடல் விருப்பத் தாளில் உள்ள மூன்று-பொத்தான் மேல் வரிசையை நீக்குகிறது</string>
   <!-- layout.startpage.changeStartPagePatch -->
+  <string name="morphe_change_start_page_entry_device_files">சாதனக் கோப்புகள்</string>
+  <string name="morphe_change_start_page_entry_downloads">பதிவிறக்கங்கள்</string>
+  <string name="morphe_change_start_page_entry_moods_and_genres">மனநிலைகள் மற்றும் வகையினங்கள்</string>
+  <string name="morphe_change_start_page_entry_new_releases">புதிய வெளியீடுகள்</string>
+  <string name="morphe_change_start_page_entry_new_releases_albums">புதிய வெளியீடுகள் (ஆல்பங்கள்)</string>
+  <string name="morphe_change_start_page_entry_new_releases_videos">புதிய வெளியீடுகள் (வீடியோக்கள்)</string>
+  <string name="morphe_change_start_page_entry_uploads">பதிவேற்றங்கள்</string>
   <!-- layout.orientation.forcePortraitOrientationPatch -->
   <!-- layout.miniplayer.changeMiniplayerColorPatch -->
   <string name="morphe_music_change_miniplayer_color_title">நிறத்தை மாற்றவும்</string>
@@ -339,7 +353,6 @@ Second \"item\" text"</string>
   <string name="morphe_music_animated_artwork_priority_entry_yandex_music">Yandex Music</string>
   <string name="morphe_music_glass_action_buttons_title">கண்ணாடி வடிவ செயல் பொத்தான்கள்</string>
   <string name="morphe_music_glass_action_buttons_summary">பிடித்தவை மற்றும் பகிர்வு போன்ற பிளேயரின் செயல் பொத்தான்களை கண்ணாடி வடிவத்தில் காண்பிக்கும், இதனால் அவை அனிமேட்டட் கலைப்படைப்புகளின் மீதும் தெளிவாகத் தெரியும்</string>
-  <string name="morphe_music_animated_artwork_about_summary">&lt;b&gt;Spotify Canvas&lt;/b&gt;&lt;br&gt;லூப்பிங் கேன்வாஸ் வீடியோவை பிளேயர் பின்னணியாகக் காண்பிக்கும். Spotify பாடல் வரிகளைப் போலவே, இது உங்கள் Spotify டோக்கனைப் பயன்படுத்துகிறது.&lt;br&gt;&lt;br&gt;&lt;b&gt;Apple Music artwork&lt;/b&gt;&lt;br&gt;பிளேயர் கலைப்படைப்பின் மேல் அனிமேட்டட் ஆல்பம் கலைப்படைப்பைக் காண்பிக்கும்.&lt;br&gt;&lt;br&gt;&lt;b&gt;Yandex Music video shots&lt;/b&gt;&lt;br&gt;லூப்பிங் வீடியோ ஷாட்டை பிளேயர் பின்னணியாகக் காண்பிக்கும். கணக்கு தேவையில்லை, ஆனால் Yandex Music அனைத்து நாடுகளிலும் கிடைக்கவில்லை.&lt;br&gt;&lt;br&gt;&lt;b&gt;Preferred artwork&lt;/b&gt;&lt;br&gt;ஒன்றுக்கு மேற்பட்டவை செயல்படுத்தப்பட்டிருந்தால், பாடலில் அது இருக்கும்போது விருப்பமான கலைப்படைப்பு பயன்படுத்தப்படும். பிளேயர் வீடியோவைக் காண்பிக்கும் போது அனிமேட்டட் கலைப்படைப்பு காட்டப்படாது.&lt;br&gt;&lt;br&gt;&lt;b&gt;Glass action buttons&lt;/b&gt;&lt;br&gt;பிடித்தவை மற்றும் பகிர்வு போன்ற பிளேயரின் செயல் பொத்தான்களை கண்ணாடிแคப்சூல்களாக வரையும். இது அனிமேட்டட் கலைப்படைப்பு இருந்தாலும் இல்லாவிட்டாலும் செயல்படும்.&lt;br&gt;&lt;br&gt;&lt;b&gt;Disclaimer&lt;/b&gt;&lt;br&gt;Spotify Canvas உங்கள் Spotify கணக்குடன் அதிகாரப்பூர்வமற்ற Spotify API-ஐப் பயன்படுத்துகிறது. எச்சரிக்கையுடன் பயன்படுத்தவும்.</string>
   <!-- layout.lyrics.lyricsPatch -->
   <string name="morphe_music_lyrics_device_unavailable">இந்த சாதனக் கோப்பிற்கு பாடல் வரிகள் கிடைக்கவில்லை.</string>
   <string name="morphe_music_lyrics_section_font_animation_title">எழுத்துரு மற்றும் அனிமேஷன்</string>

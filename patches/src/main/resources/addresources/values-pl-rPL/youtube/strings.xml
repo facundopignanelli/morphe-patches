@@ -144,7 +144,6 @@ Second \"item\" text"</string>
   <string name="morphe_disable_chapter_skip_double_tap_summary">Wyłącza gest podwójnego dotknięcia dwoma palcami do pomijania rozdziałów, który bywa przypadkowo wywoływany jednym palcem</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">Pobieraj filmy, podcasty lub utwory za pomocą zewnętrznych aplikacji do pobierania</string>
   <string name="morphe_download_force_4k_summary">Umożliwia pobieranie w jakości 1440p i 4K, nawet jeśli YouTube uzna, że to urządzenie nie jest w stanie ich odtworzyć</string>
   <string name="morphe_download_audio_language_title">Preferowany język dźwięku przy pobieraniu</string>
   <string name="morphe_download_audio_language_summary">Filmy bez ścieżki dźwiękowej w tym języku są zapisywane z domyślną ścieżką</string>
@@ -152,6 +151,13 @@ Second \"item\" text"</string>
   <string name="morphe_download_audio_language_entry_default">Domyślna ścieżka dźwiękowa</string>
   <string name="morphe_download_quality_about_title">Jakość 1080p jest niedostępna</string>
   <string name="morphe_download_quality_about_summary">Jeśli pobieranie w aplikacji nie oferuje jakości 1080p, włącz opcję \"Fałszuj rozdzielczość urządzenia\" w ustawieniach \"Zaawansowane\"</string>
+  <string name="morphe_export_video_download_load_failed">Nie udało się wczytać formatów filmu</string>
+  <string name="morphe_export_video_download_in_progress">Film jest już pobierany</string>
+  <string name="morphe_export_video_download_started">Pobieranie filmu</string>
+  <string name="morphe_export_video_download_playlist_unsupported">Playlist nie można eksportować do dokumentów. Zamiast tego pobierz każdy film osobno</string>
+  <string name="morphe_export_video_download_progress">Pobieranie filmu: %s%%</string>
+  <string name="morphe_export_video_download_canceled">Anulowano pobieranie</string>
+  <string name="morphe_export_video_download_failed">Nie udało się pobrać filmu</string>
   <string name="morphe_export_download_failed">Nie udało się wyeksportować filmu</string>
   <string name="morphe_export_download_folder_title">Eksportuj zapisane filmy</string>
   <string name="morphe_export_download_folder_summary">"Eksportuj filmy zapisane w aplikacji do pamięci urządzenia za pomocą menu pobrań w aplikacji. Dotknij tutaj, aby zmienić folder eksportu
@@ -1034,6 +1040,8 @@ Transkrypcja musi być dostępna. Pliki SRT i WebVTT wykorzystują jej dostępne
   <string name="morphe_dearrow_titles_search_title">Wyniki wyszukiwania</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">Zakładka Subskrypcje</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">Pokaż nierozmyte miniaturki</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">Zastępuje również miniaturki rozmywane przez YouTube jako treści wrażliwe, dzięki czemu nie są rozmyte</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">Pokaż przycisk DeArrow</string>
   <string name="morphe_dearrow_vote_button_summary">Dodaje u góry odtwarzacza przycisk umożliwiający głosowanie na tytuły i miniaturki DeArrow lub zgłaszanie nowych</string>
@@ -1925,11 +1933,14 @@ Ograniczenia:
   <string name="morphe_change_start_page_entry_music">Muzyka</string>
   <string name="morphe_change_start_page_entry_news">Wiadomości</string>
   <string name="morphe_change_start_page_entry_notifications">Powiadomienia</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">Centrum członków Premium</string>
+  <string name="morphe_change_start_page_entry_purchases">Zakupy</string>
   <string name="morphe_change_start_page_entry_shopping">Zakupy</string>
   <string name="morphe_change_start_page_entry_sports">Sport</string>
   <string name="morphe_change_start_page_entry_trending">Na czasie</string>
   <string name="morphe_change_start_page_entry_virtual_reality">Rzeczywistość wirtualna</string>
   <string name="morphe_change_start_page_entry_your_clips">Klipy</string>
+  <string name="morphe_change_start_page_entry_your_videos">Twoje filmy</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">Napraw pasek stanu zasłaniający górne paski</string>
   <string name="morphe_fix_status_bar_layout_summary">Utrzymuje spójny układ paska stanu, dzięki czemu nie zasłania on górnych pasków ani nie zostawia pustego miejsca nad odtwarzaczem. Wyłącz tę opcję, jeśli aplikacja ulega awarii lub górne paski wyświetlają się nieprawidłowo</string>

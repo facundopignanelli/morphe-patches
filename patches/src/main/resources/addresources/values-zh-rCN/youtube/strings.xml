@@ -144,7 +144,6 @@ Second \"item\" text"</string>
   <string name="morphe_disable_chapter_skip_double_tap_summary">禁用双指双击跳过章节的手势，该手势可能被单指意外触发</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">使用第三方下载应用程序下载视频、播客或歌曲</string>
   <string name="morphe_download_force_4k_summary">即使 YouTube 认为此设备无法播放，仍提供 1440p 和 4K 下载</string>
   <string name="morphe_download_audio_language_title">首选下载音频语言</string>
   <string name="morphe_download_audio_language_summary">没有此语言音频轨道的视频将保存默认轨道</string>
@@ -152,6 +151,13 @@ Second \"item\" text"</string>
   <string name="morphe_download_audio_language_entry_default">默认音频轨道</string>
   <string name="morphe_download_quality_about_title">1080p 不可用</string>
   <string name="morphe_download_quality_about_summary">如果应用内下载不提供 1080p，请在“高级设置”中开启“伪装设备尺寸”</string>
+  <string name="morphe_export_video_download_load_failed">无法加载视频格式</string>
+  <string name="morphe_export_video_download_in_progress">视频正在下载中</string>
+  <string name="morphe_export_video_download_started">正在下载视频</string>
+  <string name="morphe_export_video_download_playlist_unsupported">播放列表无法导出到文档。请改为下载每个视频</string>
+  <string name="morphe_export_video_download_progress">正在下载视频：%s%%</string>
+  <string name="morphe_export_video_download_canceled">下载已取消</string>
+  <string name="morphe_export_video_download_failed">无法下载视频</string>
   <string name="morphe_export_download_failed">无法导出视频</string>
   <string name="morphe_export_download_folder_title">导出已保存的视频</string>
   <string name="morphe_export_download_folder_summary">"使用应用内的下载弹出菜单将应用内保存的视频导出到您的设备存储空间。点击此处更改导出文件夹
@@ -1034,6 +1040,8 @@ Android 辅助功能设置和发布商的刻意放置可能会优先生效。通
   <string name="morphe_dearrow_titles_search_title">搜索结果</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">订阅标签页</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">显示未模糊的缩略图</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">同时替换 YouTube 因敏感内容而模糊的缩略图，使其不再模糊</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">显示 DeArrow 按钮</string>
   <string name="morphe_dearrow_vote_button_summary">在视频播放器顶部添加一个按钮，用于对 DeArrow 标题和缩略图进行投票，或提交新的内容</string>
@@ -1926,11 +1934,14 @@ Android 辅助功能设置和发布商的刻意放置可能会优先生效。通
   <string name="morphe_change_start_page_entry_music">音乐</string>
   <string name="morphe_change_start_page_entry_news">新闻</string>
   <string name="morphe_change_start_page_entry_notifications">通知</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">Premium 会员中心</string>
+  <string name="morphe_change_start_page_entry_purchases">购买项目</string>
   <string name="morphe_change_start_page_entry_shopping">购物</string>
   <string name="morphe_change_start_page_entry_sports">体育</string>
   <string name="morphe_change_start_page_entry_trending">趋势</string>
   <string name="morphe_change_start_page_entry_virtual_reality">虚拟实境</string>
   <string name="morphe_change_start_page_entry_your_clips">你的剪辑</string>
+  <string name="morphe_change_start_page_entry_your_videos">您的视频</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">修复状态栏覆盖顶部栏的问题</string>
   <string name="morphe_fix_status_bar_layout_summary">保持状态栏布局一致，使其不覆盖顶部栏且播放器上方无空白区域。如果应用崩溃或顶部栏显示异常，请关闭此选项</string>

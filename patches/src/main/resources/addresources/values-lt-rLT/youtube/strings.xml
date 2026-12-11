@@ -144,7 +144,6 @@ Norėdami, kad funkcija veiktų paleidus vaizdo įrašą fone, „YouTube“ bat
   <string name="morphe_disable_chapter_skip_double_tap_summary">Išjungia dviejų pirštų dvigubo bakstelėjimo gestą, kuris praleidžia skyrius ir gali būti netyčia suaktyvintas vienu pirštu</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_external_downloader_screen_summary">Atsisiųskite vaizdo įrašus, tinklalaides ar dainas trečiųjų šalių atsisiuntimo programėlėmis</string>
   <string name="morphe_download_force_4k_summary">Pasiūlo 1440p ir 4K atsisiuntimo kokybę, net jei „YouTube“ nusprendžia, kad ši įrenginys jų negali atgavaidinti</string>
   <string name="morphe_download_audio_language_title">Kuri kalba pirmenybė suteikiama atsisiunčiant garsą</string>
   <string name="morphe_download_audio_language_summary">Vaizdo įrašai be garso takelio šia kalba išsaugo standartinį takelį</string>
@@ -152,6 +151,13 @@ Norėdami, kad funkcija veiktų paleidus vaizdo įrašą fone, „YouTube“ bat
   <string name="morphe_download_audio_language_entry_default">Standartinis garso takelis</string>
   <string name="morphe_download_quality_about_title">1080p nepriejengama</string>
   <string name="morphe_download_quality_about_summary">Jei programėlėje siunčiamų failų kokybė nepasiekia 1080p, išjungimuose „Advanced“ įjunkite „Spoof device dimensions“</string>
+  <string name="morphe_export_video_download_load_failed">Nepavyko įkrauti vaizdo įrašų formatų</string>
+  <string name="morphe_export_video_download_in_progress">Vaizdo įrašas jau siunčiamas</string>
+  <string name="morphe_export_video_download_started">Atsisiunčiamas vaizdo įrašas</string>
+  <string name="morphe_export_video_download_playlist_unsupported">Grožinių sąrašų galima eksportuoti į dokumentus. Vietoj to atsisiųskite kiekvieną vaizdo įrašą atskirai</string>
+  <string name="morphe_export_video_download_progress">Atsisiunčiamas vaizdo įrašas: %s%%</string>
+  <string name="morphe_export_video_download_canceled">Atsisiuntimas nutrauktas</string>
+  <string name="morphe_export_video_download_failed">Nepavyko atsisiųsti vaizdo įrašo</string>
   <string name="morphe_export_download_failed">Nepavyko eksportuoti vaizdo įrašo</string>
   <string name="morphe_export_download_folder_title">Eksportuoti išsaugotus vaizdo įrašus</string>
   <string name="morphe_export_download_folder_summary">"Eksportuokite programėlėje išsaugotus vaizdo įrašus į savo įrenginio atmintį naudodami programėlės atsisiuntimų išskleidžiamąjį meniu. Bakstelėkite čia, kad pakeistumėte eksporto aplanką
@@ -1034,6 +1040,8 @@ Vaizdo įrašai užklausiami pagal trumpą maišyto vaizdo įrašo ID priešdėl
   <string name="morphe_dearrow_titles_search_title">Paieškos rezultatai</string>
   <!-- 'Subscriptions' should be translated using the same localized wording YouTube displays for the tab. -->
   <string name="morphe_dearrow_titles_subscription_title">Skirtukas „Prenumeratos“</string>
+  <string name="morphe_dearrow_unblur_thumbnails_title">Rodyti neblurių miniaturų</string>
+  <string name="morphe_dearrow_unblur_thumbnails_summary">Taip pat pakeičia miniaturas, kurias YouTube bluruoja kaip jautrų turinį, kad jos nebūtų bluruotos</string>
   <string name="morphe_dearrow_vote_title">DeArrow</string>
   <string name="morphe_dearrow_vote_button_title">Rodyti DeArrow mygtuką</string>
   <string name="morphe_dearrow_vote_button_summary">Prideda mygtuką į vaizdo įrašų grotuvo viršų, kad būtų galima balsuoti už DeArrow pavadinimus ir miniaturinius vaizdus arba pateikti naujus</string>
@@ -1926,11 +1934,14 @@ Kad būtų rodomas meniu „Garso takelis“, parinktyje „Maskuoti vaizdo įra
   <string name="morphe_change_start_page_entry_music">Muzika</string>
   <string name="morphe_change_start_page_entry_news">Naujienos</string>
   <string name="morphe_change_start_page_entry_notifications">Pranešimai</string>
+  <string name="morphe_change_start_page_entry_premium_member_hub">Premium narių centras</string>
+  <string name="morphe_change_start_page_entry_purchases">Pirkiniai</string>
   <string name="morphe_change_start_page_entry_shopping">Apsipirkimas</string>
   <string name="morphe_change_start_page_entry_sports">Sportas</string>
   <string name="morphe_change_start_page_entry_trending">Populiaru</string>
   <string name="morphe_change_start_page_entry_virtual_reality">Virtuali realybė</string>
   <string name="morphe_change_start_page_entry_your_clips">Jūsų klipai</string>
+  <string name="morphe_change_start_page_entry_your_videos">Jūsų vaizdo įrašai</string>
   <!-- layout.statusbar.hideStatusBarPatch -->
   <string name="morphe_fix_status_bar_layout_title">Ištaisyti būsenos juostą, dengiančią viršutines juostas</string>
   <string name="morphe_fix_status_bar_layout_summary">Laiko būsenos juostos išdėstymą nuoseklų, kad ji nengeltų viršutinių juostų ir nepaliktų tuščios vietos virš grojimo įrenginio. Išjunkite šią parinktį, jei programėlė žlunga arba viršutinės juostos atrodo netinkamai</string>
